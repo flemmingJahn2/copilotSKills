@@ -1,0 +1,13 @@
+/eclipse
+/session-state
+/ide
+/jb
+/logs
+/command-history-state.json
+/config.json
+/permissions-config.json
+/session-store.db
+/session-store.db-shm
+/session-store.db-wal
+/settings.json
+/vscode.session.metadata.cache.json
